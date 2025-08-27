@@ -1,0 +1,16 @@
+# Configurações do Banco de Dados PostgreSQL
+DB_ENGINE=django.db.backends.postgresql
+DB_NAME=dashboard_db
+DB_USER=dashboard_user
+DB_PASSWORD=sua_senha_aqui
+DB_HOST=localhost
+DB_PORT=5432
+
+# Configurações do Django
+SECRET_KEY=sua_chave_secreta_aqui_muito_longa_e_aleatoria
+DEBUG=True
+ALLOWED_HOSTS=localhost,127.0.0.1
+
+# Configurações do Celery/Redis
+CELERY_BROKER_URL=redis://localhost:6379/0
+CELERY_RESULT_BACKEND=redis://localhost:6379/0

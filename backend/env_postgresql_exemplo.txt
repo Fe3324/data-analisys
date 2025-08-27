@@ -1,0 +1,38 @@
+# ========================================
+# CONFIGURAÇÃO DO POSTGRESQL
+# ========================================
+# 
+# Para usar PostgreSQL, renomeie este arquivo para .env
+# e altere os valores abaixo com suas configurações reais
+#
+# Se não configurar, o sistema usará SQLite automaticamente
+# ========================================
+
+# Configurações do Banco de Dados PostgreSQL
+DB_ENGINE=django.db.backends.postgresql
+DB_NAME=seu_banco_aqui
+DB_USER=seu_usuario_aqui
+DB_PASSWORD=sua_senha_aqui
+DB_HOST=localhost
+DB_PORT=5432
+
+# Configurações do Django
+SECRET_KEY=sua_chave_secreta_aqui_muito_longa_e_aleatoria
+DEBUG=True
+ALLOWED_HOSTS=localhost,127.0.0.1
+
+# Configurações do Celery/Redis
+CELERY_BROKER_URL=redis://localhost:6379/0
+CELERY_RESULT_BACKEND=redis://localhost:6379/0
+
+# ========================================
+# INSTRUÇÕES:
+# ========================================
+# 1. Renomeie este arquivo para .env
+# 2. Altere os valores acima com suas configurações reais
+# 3. Certifique-se de que o PostgreSQL está rodando
+# 4. Execute: python manage.py migrate
+# 5. Execute: python manage.py runserver
+#
+# Se algo der errado, o sistema automaticamente usará SQLite
+# ========================================
